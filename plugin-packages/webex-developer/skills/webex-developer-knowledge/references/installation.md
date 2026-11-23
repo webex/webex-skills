@@ -1,19 +1,19 @@
 # Installation
 
-The canonical skill directory is `webex-api-knowledge`. It requires Node.js 20 or newer and has no third-party package dependencies.
+The canonical skill directory is `webex-developer-knowledge`. It requires Node.js 20 or newer and has no third-party package dependencies.
 
 ## Package installation
 
 Install directly from the latest release package in the public `webex-skills`
 repository. To pin a version, replace `latest` with a version from
-`skills/webex-api-knowledge/release/`, for example `0.2.0-beta.0`.
+`skills/webex-developer-knowledge/release/`, for example `0.2.0-beta.0`.
 
 User-level installation, available across projects:
 
 ```bash
 npx --yes \
-  --package https://raw.githubusercontent.com/webex/webex-skills/main/skills/webex-api-knowledge/release/webex-api-knowledge-latest.tgz \
-  webex-api-knowledge install \
+  --package https://raw.githubusercontent.com/webex/webex-skills/main/skills/webex-developer-knowledge/release/webex-developer-knowledge-latest.tgz \
+  webex-developer-knowledge install \
   --client all \
   --scope user
 ```
@@ -24,8 +24,8 @@ Project-level installation, run from the target project:
 cd /path/to/project
 
 npx --yes \
-  --package https://raw.githubusercontent.com/webex/webex-skills/main/skills/webex-api-knowledge/release/webex-api-knowledge-latest.tgz \
-  webex-api-knowledge install \
+  --package https://raw.githubusercontent.com/webex/webex-skills/main/skills/webex-developer-knowledge/release/webex-developer-knowledge-latest.tgz \
+  webex-developer-knowledge install \
   --client all \
   --scope project
 ```
@@ -35,8 +35,8 @@ package version.
 
 ## Repository installation
 
-- Codex and GitHub Copilot in VS Code discover the installed directory at `.agents/skills/webex-api-knowledge`.
-- Claude Code expects the same directory at `.claude/skills/webex-api-knowledge`.
+- Codex and GitHub Copilot in VS Code discover the installed directory at `.agents/skills/webex-developer-knowledge`.
+- Claude Code expects the same directory at `.claude/skills/webex-developer-knowledge`.
 
 For Claude Code, copy the canonical directory rather than maintaining a rewritten skill. On Windows, copying is preferred over symlinking because symlink creation may require Developer Mode or elevated privileges.
 
@@ -44,9 +44,9 @@ For Claude Code, copy the canonical directory rather than maintaining a rewritte
 
 Copy the canonical directory to:
 
-- Codex: `~/.agents/skills/webex-api-knowledge`
-- GitHub Copilot: `~/.copilot/skills/webex-api-knowledge`
-- Claude Code: `~/.claude/skills/webex-api-knowledge`
+- Codex: `~/.agents/skills/webex-developer-knowledge`
+- GitHub Copilot: `~/.copilot/skills/webex-developer-knowledge`
+- Claude Code: `~/.claude/skills/webex-developer-knowledge`
 
 The bundled installer performs these copies without platform-specific shell commands:
 
@@ -60,9 +60,9 @@ The `agents/openai.yaml` file provides optional Codex presentation metadata. Oth
 
 ## Invocation
 
-- Codex: `$webex-api-knowledge`
-- Claude Code: `/webex-api-knowledge`
-- GitHub Copilot VS Code Agent Mode: ask Copilot to use the `webex-api-knowledge` skill, or let it select the skill from its description.
+- Codex: `$webex-developer-knowledge`
+- Claude Code: `/webex-developer-knowledge`
+- GitHub Copilot VS Code Agent Mode: ask Copilot to use the `webex-developer-knowledge` skill, or let it select the skill from its description.
 
 ## Codex network permission
 

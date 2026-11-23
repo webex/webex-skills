@@ -6,7 +6,7 @@ import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const SKILL_NAME = "webex-api-knowledge";
+const SKILL_NAME = "webex-developer-knowledge";
 const SCRIPT_DIRECTORY = dirname(fileURLToPath(import.meta.url));
 const SKILL_DIRECTORY = resolve(SCRIPT_DIRECTORY, "..", "skill", SKILL_NAME);
 const { version: VERSION } = JSON.parse(
@@ -17,7 +17,7 @@ const SCOPES = new Set(["project", "user"]);
 
 function usage() {
   return [
-    "Usage: webex-api-knowledge install",
+    "Usage: webex-developer-knowledge install",
     "       --client <codex|copilot|claude|all>",
     "       --scope <project|user> [--force]",
     "",

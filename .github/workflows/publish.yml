@@ -8,7 +8,7 @@ on:
         required: true
         type: choice
         options:
-          - webex-api-knowledge
+          - webex-developer-knowledge
           - webex-connect-setup
           - webexconnect-android-push-inapp-messaging-builder
           - webexconnect-apple-messages-for-business-sendmessage

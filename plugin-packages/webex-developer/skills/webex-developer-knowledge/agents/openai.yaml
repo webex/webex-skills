@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webex Developer Knowledge"
+  short_description: "Build Webex integrations with grounded API knowledge"
+  default_prompt: "Use $webex-developer-knowledge to build this Webex API integration."

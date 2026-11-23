@@ -120,9 +120,9 @@
       ],
       "skills": [
         {
-          "name": "webex-api-knowledge",
+          "name": "webex-developer-knowledge",
           "description": "Retrieve grounded Webex Public API and integration knowledge, then implement or explain working Webex code in the user's local project. Use for Webex REST APIs, OAuth integrations, webhooks, meetings, messaging, calling, contact center, and related developer-portal questions. Do not use for administering a live Webex organization unless the user separately requests that action.",
-          "path": "skills/webex-api-knowledge/skill/webex-api-knowledge"
+          "path": "skills/webex-developer-knowledge/skill/webex-developer-knowledge"
         }
       ]
     }

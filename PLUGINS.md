@@ -38,4 +38,4 @@ Surfaces: Claude Code, Codex
 
 | Skill | Description |
 | --- | --- |
-| [`webex-api-knowledge`](<skills/webex-api-knowledge/skill/webex-api-knowledge/SKILL.md>) | Retrieve grounded Webex Public API and integration knowledge, then implement or explain working Webex code in the user's local project. Use for Webex REST APIs, OAuth integrations, webhooks, meetings, messaging, calling, contact center, and related developer-portal questions. Do not use for administering a live Webex organization unless the user separately requests that action. |
+| [`webex-developer-knowledge`](<skills/webex-developer-knowledge/skill/webex-developer-knowledge/SKILL.md>) | Retrieve grounded Webex Public API and integration knowledge, then implement or explain working Webex code in the user's local project. Use for Webex REST APIs, OAuth integrations, webhooks, meetings, messaging, calling, contact center, and related developer-portal questions. Do not use for administering a live Webex organization unless the user separately requests that action. |

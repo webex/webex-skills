@@ -6,10 +6,10 @@ Agent skills and plugins for building with Webex, for Codex, GitHub Copilot, Cla
 
 | Package | Description | Details |
 | --- | --- | --- |
-| [webex-api-knowledge](skills/webex-api-knowledge/) | Grounded Webex Public API knowledge for building integrations | [releases](skills/webex-api-knowledge/release/) |
+| [webex-developer-knowledge](skills/webex-developer-knowledge/) | Grounded Webex Public API knowledge for building integrations | [releases](skills/webex-developer-knowledge/release/) |
 | [Webex Connect skills](PLUGINS.md) | 19 individually versioned and installable Webex Connect skill packages | [skill workspaces](skills/) |
 | [webex-connect-ai](plugins/webex-connect-ai/) | Plugin recipe linking 19 independently packaged Webex Connect skills | [plugin source](plugins/webex-connect-ai/) |
-| [webex-developer](plugins/webex-developer/) | Claude Code and Codex plugin for the webex-api-knowledge skill | [plugin source](plugins/webex-developer/) |
+| [webex-developer](plugins/webex-developer/) | Claude Code and Codex plugin for the webex-developer-knowledge skill | [plugin source](plugins/webex-developer/) |
 
 See each skill's README for installation and usage.
 
@@ -79,7 +79,7 @@ Versions are `X.Y.Z` (stable) or `X.Y.Z-beta.N` (pre-release). Stable releases r
 
 **Stable release**
 
-1. Locally, ask your agent to use the project skill **skill-changelog** (e.g. "use skill-changelog to prepare the webex-api-knowledge 1.0.0 changelog"). It collects commits since the last stable tag, drafts the entry for your review, bumps `version` if needed, pushes a `changelog/<name>-<version>` branch, and opens a PR.
+1. Locally, ask your agent to use the project skill **skill-changelog** (e.g. "use skill-changelog to prepare the webex-developer-knowledge 1.0.0 changelog"). It collects commits since the last stable tag, drafts the entry for your review, bumps `version` if needed, pushes a `changelog/<name>-<version>` branch, and opens a PR.
 2. Review, edit if needed, and merge the PR.
 3. Run **Actions > Package skill release** and pick the skill. The workflow fails if the stable version has no entry in `skills/<name>/release/CHANGELOG.md`.
 

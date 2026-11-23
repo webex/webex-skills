@@ -8,7 +8,7 @@ project. It does not administer a live Webex organization.
 
 ## What the plugin runs, sends, and stores
 
-The `webex-api-knowledge` skill runs a bundled Node.js 20+ helper script on
+The `webex-developer-knowledge` skill runs a bundled Node.js 20+ helper script on
 your machine. The helper:
 
 - Signs you in with Webex OAuth (authorization code with PKCE, public client,
@@ -46,6 +46,6 @@ codex plugin add webex-developer@webex-skills
 
 ## Source
 
-This folder is generated. Skill source lives in `skills/webex-api-knowledge/`
+This folder is generated. Skill source lives in `skills/webex-developer-knowledge/`
 of [webex/webex-skills](https://github.com/webex/webex-skills), and
 `npm run plugin:build` assembles this package. Licensed under MIT.

@@ -1,14 +1,14 @@
 {
-  "name": "webex-api-knowledge",
+  "name": "webex-developer-knowledge",
   "version": "1.0.0",
-  "description": "Installer bundle for the Webex API Knowledge skill.",
+  "description": "Installer bundle for the Webex Developer Knowledge skill.",
   "type": "module",
   "private": true,
   "bin": {
-    "webex-api-knowledge": "scripts/install-skill.mjs"
+    "webex-developer-knowledge": "scripts/install-skill.mjs"
   },
   "files": [
-    "skill/webex-api-knowledge/",
+    "skill/webex-developer-knowledge/",
     "scripts/install-skill.mjs",
     "README.md"
   ],

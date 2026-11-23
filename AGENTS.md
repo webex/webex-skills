@@ -28,5 +28,5 @@ structure or marketplace metadata.
   `node --test tests/plugins.test.mjs` to verify plugin assembly and links.
 - Keep credentials and local `.env` files out of packages. A blank
   `.env.example` is allowed where a skill needs one.
-- Do not change the `webex-api-knowledge` workspace, release files, or workflow
+- Do not change the `webex-developer-knowledge` workspace, release files, or workflow
   unless the task explicitly includes that skill.

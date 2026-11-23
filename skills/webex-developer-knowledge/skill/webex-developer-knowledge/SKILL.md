@@ -1,9 +1,9 @@
 ---
-name: webex-api-knowledge
+name: webex-developer-knowledge
 description: Retrieve grounded Webex Public API and integration knowledge, then implement or explain working Webex code in the user's local project. Use for Webex REST APIs, OAuth integrations, webhooks, meetings, messaging, calling, contact center, and related developer-portal questions. Do not use for administering a live Webex organization unless the user separately requests that action.
 ---
 
-# Webex API Knowledge
+# Webex Developer Knowledge
 
 Use the local helper to ground Webex API work before relying on recalled API details. The helper owns browser login, token refresh, secure local token storage, and calls to the structured knowledge endpoint; never ask the user to paste a token into chat.
 

@@ -109,7 +109,7 @@ test("standalone Webex Connect installs use private GitHub release packages", ()
   const root = new URL("../", import.meta.url).pathname;
   const skillsRoot = join(root, "skills");
   const connectSkills = readdirSync(skillsRoot, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && entry.name !== "webex-api-knowledge");
+    .filter((entry) => entry.isDirectory() && entry.name !== "webex-developer-knowledge");
   assert.equal(connectSkills.length, 19);
   for (const entry of connectSkills) {
     const directory = join(skillsRoot, entry.name);

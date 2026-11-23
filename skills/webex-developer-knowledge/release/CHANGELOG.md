@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the `webex-api-knowledge` skill. Entries exist only for stable versions; pre-release changes are included in the next stable entry.
+All notable changes to the `webex-developer-knowledge` skill. Entries exist only for stable versions; pre-release changes are included in the next stable entry.
 
 ## [1.0.0] - 2026-11-19
 

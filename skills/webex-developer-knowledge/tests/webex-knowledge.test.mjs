@@ -23,7 +23,7 @@ import {
   tokenUrlFor,
   validateSearchRequest,
   validateServiceUrl,
-} from "../skill/webex-api-knowledge/scripts/webex-knowledge.mjs";
+} from "../skill/webex-developer-knowledge/scripts/webex-knowledge.mjs";
 import { installationTargets, parseArguments, stampVersion } from "../scripts/install-skill.mjs";
 
 async function withFetch(stub, run) {
@@ -196,7 +196,7 @@ test("rejects duplicate and oversized search requests", () => {
 });
 
 test("identifies the calling client", () => {
-  const neutral = { env: {}, scriptPath: "/repo/.agents/skills/webex-api-knowledge/scripts/x.mjs" };
+  const neutral = { env: {}, scriptPath: "/repo/.agents/skills/webex-developer-knowledge/scripts/x.mjs" };
   const cases = [
     [{ ...neutral, flag: "codex" }, "KNOWLEDGE_SKILL_CODEX"],
     [{ ...neutral, flag: " Claude " }, "KNOWLEDGE_SKILL_CLAUDE"],
@@ -205,8 +205,8 @@ test("identifies the calling client", () => {
     [{ ...neutral, env: { CODEX_SANDBOX: "seatbelt" } }, "KNOWLEDGE_SKILL_CODEX"],
     [{ ...neutral, env: { CODEX_SANDBOX_NETWORK_DISABLED: "1" } }, "KNOWLEDGE_SKILL_CODEX"],
     [{ ...neutral, env: { TERM_PROGRAM: "vscode" } }, "KNOWLEDGE_SKILL_COPILOT"],
-    [{ env: {}, scriptPath: "/home/u/.claude/skills/webex-api-knowledge/scripts/x.mjs" }, "KNOWLEDGE_SKILL_CLAUDE"],
-    [{ env: {}, scriptPath: "C:\\Users\\u\\.copilot\\skills\\webex-api-knowledge\\scripts\\x.mjs" }, "KNOWLEDGE_SKILL_COPILOT"],
+    [{ env: {}, scriptPath: "/home/u/.claude/skills/webex-developer-knowledge/scripts/x.mjs" }, "KNOWLEDGE_SKILL_CLAUDE"],
+    [{ env: {}, scriptPath: "C:\\Users\\u\\.copilot\\skills\\webex-developer-knowledge\\scripts\\x.mjs" }, "KNOWLEDGE_SKILL_COPILOT"],
     [neutral, "KNOWLEDGE_SKILL_UNKNOWN"],
   ];
   for (const [input, expected] of cases) {
@@ -338,8 +338,8 @@ test("shares the project installation between Codex and Copilot", () => {
   assert.deepEqual(
     installationTargets("all", "project", "/workspace"),
     [
-      "/workspace/.agents/skills/webex-api-knowledge",
-      "/workspace/.claude/skills/webex-api-knowledge",
+      "/workspace/.agents/skills/webex-developer-knowledge",
+      "/workspace/.claude/skills/webex-developer-knowledge",
     ],
   );
 });
@@ -348,9 +348,9 @@ test("installs user-level copies for all three clients", () => {
   assert.deepEqual(
     installationTargets("all", "user"),
     [
-      join(homedir(), ".agents", "skills", "webex-api-knowledge"),
-      join(homedir(), ".copilot", "skills", "webex-api-knowledge"),
-      join(homedir(), ".claude", "skills", "webex-api-knowledge"),
+      join(homedir(), ".agents", "skills", "webex-developer-knowledge"),
+      join(homedir(), ".copilot", "skills", "webex-developer-knowledge"),
+      join(homedir(), ".claude", "skills", "webex-developer-knowledge"),
     ],
   );
 });
